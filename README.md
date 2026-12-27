@@ -4,9 +4,9 @@
 
 **📍 Madrid, España · Aprendizaje continuo · Automatización IT**
 
-[💼 LinkedIn](https://www.linkedin.com/in/ivanperezdepaz/) · [🐙 Perfil de GitHub](https://github.com/ivanperezdepaz)
+[![LinkedIn](assets/nav-linkedin.svg)](https://www.linkedin.com/in/ivanperezdepaz/) [![GitHub](assets/nav-github.svg)](https://github.com/ivanperezdepaz)
 
-[Español](#sobre-mí) · [English](#english) · [Proyectos](#proyectos) · [Certificaciones](#certificaciones)
+[![Español](assets/nav-es.svg)](#sobre-mí) [![English](assets/nav-en.svg)](#english) [![Proyectos](assets/nav-projects.svg)](#proyectos) [![Certificaciones](assets/nav-credentials.svg)](#certificaciones)
 
 </div>
 
@@ -22,12 +22,20 @@ Me interesa especialmente aplicar la inteligencia artificial y la automatizació
 
 ### Mi trayectoria
 
+![Trayectoria profesional: Telecomun, Zelenza, TiiZss y Abai](assets/career-timeline.svg)
+
+<details>
+<summary><strong>Ver experiencia en detalle</strong></summary>
+
 | Experiencia | Enfoque | Periodo |
 |---|---|---|
 | 🟦 **Telecomun** · IT Support Technician | Soporte corporativo, Microsoft 365, Exchange y Active Directory | Dic. 2026 – Actualidad |
 | 🟩 **Zelenza** · Técnico de incidencias IT | Telecomunicaciones, servicios Vodafone y gestión ITSM | Nov. 2025 – Dic. 2026 |
 | 🟪 **TiiZss** · Prácticas de ciberseguridad | IA generativa y contenidos técnicos | Abr. – Jun. 2025 |
 | 🟨 **Abai** · Prácticas de redes | Diseño y simulación de redes | Abr. – Jun. 2023 |
+
+</details>
+
 
 ## Tecnologías
 
@@ -72,15 +80,31 @@ Me interesa especialmente aplicar la inteligencia artificial y la automatizació
 
 ## Proyectos
 
+![Proyectos: arquitectura de red, GMAIL ZERO e IA y Big Data](assets/project-overview.svg)
+
+### 🌐 Proyecto final de ASIR
+
+[**Explorar Arquitecturas-Redes →**](https://github.com/ivanperezdepaz/Arquitecturas-Redes)
+
+<details>
+<summary><strong>Ver descripción y estado de todos los proyectos</strong></summary>
+
 | Proyecto | Descripción | Estado |
 |---|---|---|
 | [Diseño de red multisedes](https://github.com/ivanperezdepaz/Arquitecturas-Redes) | Proyecto final de ASIR: arquitectura empresarial simulada con 8 sedes regionales y 21 ubicaciones locales en Cisco Packet Tracer. | 🟢 Realizado · documentación pública pendiente |
 | **GMAIL ZERO** | Proyecto personal para organizar correo electrónico y automatizar flujos mediante Google Apps Script. | 🟡 En desarrollo |
 | **IA & Big Data** | Aprendizaje y prácticas del máster. | 🔵 En formación |
 
+</details>
+
 Los proyectos se documentarán progresivamente. No se publicarán credenciales, datos personales ni información confidencial de empresas.
 
 ## Formación
+
+![Trayectoria académica: Máster en IA y Big Data, ASIR y SMR](assets/education-path.svg)
+
+<details>
+<summary><strong>Ver titulaciones completas</strong></summary>
 
 | Titulación | Centro | Periodo |
 |---|---|---|
@@ -88,10 +112,16 @@ Los proyectos se documentarán progresivamente. No se publicarán credenciales, 
 | Técnico Superior en Administración de Sistemas Informáticos en Red | DigitechFP | 2023 – 2025 |
 | Técnico en Sistemas Microinformáticos y Redes | Centro de Estudios Superiores Afuera | 2021 – 2023 |
 
+</details>
+
+
 ## Certificaciones
 
-- **Proactivanet Certified Technician ITSM – Bronze** · Proactivanet, abril de 2026.
-- **Atención al cliente a través de medios interactivos o digitales (COMM114PO)** · Audiolis, abril de 2026.
+> 🟢 **Proactivanet Certified Technician ITSM – Bronze**  
+> Proactivanet · Abril de 2026
+
+> 🔵 **Atención al cliente a través de medios interactivos o digitales (COMM114PO)**  
+> Audiolis · Abril de 2026
 
 ---
 
@@ -126,6 +156,6 @@ I aim to develop practical solutions that improve IT operations and eventually l
 
 **Aprender · Construir · Documentar · Mejorar**
 
-[Conecta conmigo en LinkedIn](https://www.linkedin.com/in/ivanperezdepaz/) · [Ver repositorios](https://github.com/ivanperezdepaz?tab=repositories)
+[![LinkedIn](assets/nav-linkedin.svg)](https://www.linkedin.com/in/ivanperezdepaz/) [![GitHub](assets/nav-github.svg)](https://github.com/ivanperezdepaz?tab=repositories)
 
 </div>
