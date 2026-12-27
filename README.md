@@ -1,13 +1,10 @@
 <div align="center">
 
-# Iván Pérez de Paz
+![Iván Pérez de Paz · Portfolio técnico](assets/portfolio-header.svg)
 
-### IT Support Technician · Systems & Networking · AI & Big Data
+**📍 Madrid, España · Aprendizaje continuo · Automatización IT**
 
-**Madrid, España** · Aprendizaje continuo · Automatización IT
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_profesional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivanperezdepaz/)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ivanperezdepaz)
+[💼 LinkedIn](https://www.linkedin.com/in/ivanperezdepaz/) · [🐙 Perfil de GitHub](https://github.com/ivanperezdepaz)
 
 [Español](#sobre-mí) · [English](#english) · [Proyectos](#proyectos) · [Certificaciones](#certificaciones)
 
@@ -27,12 +24,14 @@ Me interesa especialmente aplicar la inteligencia artificial y la automatizació
 
 | Experiencia | Enfoque | Periodo |
 |---|---|---|
-| **Telecomun** · IT Support Technician | Soporte corporativo, Microsoft 365, Exchange y Active Directory | Dic. 2026 – Actualidad |
-| **Zelenza** · Técnico de incidencias IT | Telecomunicaciones, servicios Vodafone y gestión ITSM | Nov. 2025 – Dic. 2026 |
-| **TiiZss** · Prácticas de ciberseguridad | IA generativa y contenidos técnicos | Abr. – Jun. 2025 |
-| **Abai** · Prácticas de redes | Diseño y simulación de redes | Abr. – Jun. 2023 |
+| 🟦 **Telecomun** · IT Support Technician | Soporte corporativo, Microsoft 365, Exchange y Active Directory | Dic. 2026 – Actualidad |
+| 🟩 **Zelenza** · Técnico de incidencias IT | Telecomunicaciones, servicios Vodafone y gestión ITSM | Nov. 2025 – Dic. 2026 |
+| 🟪 **TiiZss** · Prácticas de ciberseguridad | IA generativa y contenidos técnicos | Abr. – Jun. 2025 |
+| 🟨 **Abai** · Prácticas de redes | Diseño y simulación de redes | Abr. – Jun. 2023 |
 
 ## Tecnologías
+
+![Áreas técnicas: sistemas, redes e IA](assets/technical-areas.svg)
 
 <details open>
 <summary><strong>Experiencia profesional</strong></summary>
@@ -75,9 +74,9 @@ Me interesa especialmente aplicar la inteligencia artificial y la automatizació
 
 | Proyecto | Descripción | Estado |
 |---|---|---|
-| [Diseño de red multisedes](https://github.com/ivanperezdepaz/Arquitecturas-Redes) | Proyecto final de ASIR: arquitectura empresarial simulada con 8 sedes regionales y 21 ubicaciones locales en Cisco Packet Tracer. | Proyecto realizado · documentación pública pendiente |
-| **GMAIL ZERO** | Proyecto personal para organizar correo electrónico y automatizar flujos mediante Google Apps Script. | En desarrollo |
-| **IA & Big Data** | Aprendizaje y prácticas del máster. | En formación |
+| [Diseño de red multisedes](https://github.com/ivanperezdepaz/Arquitecturas-Redes) | Proyecto final de ASIR: arquitectura empresarial simulada con 8 sedes regionales y 21 ubicaciones locales en Cisco Packet Tracer. | 🟢 Realizado · documentación pública pendiente |
+| **GMAIL ZERO** | Proyecto personal para organizar correo electrónico y automatizar flujos mediante Google Apps Script. | 🟡 En desarrollo |
+| **IA & Big Data** | Aprendizaje y prácticas del máster. | 🔵 En formación |
 
 Los proyectos se documentarán progresivamente. No se publicarán credenciales, datos personales ni información confidencial de empresas.
 
